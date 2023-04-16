@@ -39,6 +39,8 @@ The currently outstanding feature requests include:
 
 ### Solution Overview
 
+![outbreakers xyz_](https://user-images.githubusercontent.com/14353336/232340426-b49cea30-37cc-4cb1-a1e6-9d890a5ace2f.png)
+
 * Web application for building forms dynamically
 * Built with React and Rails
 * Deployed to Dokku: https://outbreakers.xyz/
