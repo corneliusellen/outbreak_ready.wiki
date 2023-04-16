@@ -31,7 +31,11 @@ Contacts: Amanda Tran and Alice White
 
 Cornelius Codes LLC was contracted to build this application in 2020. The tool was originally hosted on Heroku, however Heroku has since retired their free hosting services. The tool is almost ready to be used widely by the Integrated Food Safety Centers of Excellence, but is missing a few components and polishing.
 
-This project was continued at the Mile High Hackathon in 2023
+This project was continued at the Mile High Hackathon in 2023. During this effort, the project was redeployed to a new hosting service and made accessible for testing.
+
+The currently outstanding feature requests include:
+* Building out Menu OCR and Upload feature
+* Creating admin and user levels of access
 
 ### Solution Overview
 
