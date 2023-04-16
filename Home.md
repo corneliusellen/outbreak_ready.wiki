@@ -48,7 +48,9 @@ The currently outstanding feature requests include:
 
 ## Options Considered 
 
-Another potential solution would be to use [Google Forms](https://docs.google.com/forms/u/0/?tgif=d) with a [Form Builder](https://workspace.google.com/marketplace/app/form_builder_for_sheets/463417060578) addon. Google Docs can be used to automatically pull text from food menus through [OCR](https://support.google.com/drive/answer/176692?hl=en&co=GENIE.Platform%3DDesktop).
+Potentially free hosting solutions for non-profits: https://www.codeinwp.com/blog/free-nonprofit-website-hosting/
+
+Another potential form solution would be to use [Google Forms](https://docs.google.com/forms/u/0/?tgif=d) with a [Form Builder](https://workspace.google.com/marketplace/app/form_builder_for_sheets/463417060578) addon. Google Docs can be used to automatically pull text from food menus through [OCR](https://support.google.com/drive/answer/176692?hl=en&co=GENIE.Platform%3DDesktop).
 
 * Google Sheets is a free service managed by Google and accessible with a standard Google account.
 * Form Builder is a Google Sheets [addon](https://developers.google.com/apps-script/overview).
