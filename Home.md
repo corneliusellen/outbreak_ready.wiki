@@ -1,7 +1,18 @@
 # Overview
 ## Problem Statement
 
-What is this for? What problem are you addressing?
+Colorado School of Public Health / Colorado Integrated Food Safety Center of Excellence
+[www.COFoodSafety.org](http://www.cofoodsafety.org/) 
+
+Contacts: Amanda Tran and Alice White
+
+1. Questionnaire Builder
+This tool will be circulated to local and state health departments nationwide to assist foodborne investigators in building questionnaires specific to an outbreak. The tool offers:
+A curated database of questions to use in different outbreak scenarios
+A user-friendly design that foodborne investigators can use to efficiently and rapidly build questionnaires specific to the outbreak
+A way to easily export the questionnaire to different applications (PDF, Word, REDCap) 
+Cornelius Codes LLC was contracted to build this application in 2020. The tool was originally hosted on Heroku, however Heroku has since retired their free hosting services. The tool is almost ready to be used widely by the Integrated Food Safety Centers of Excellence, but is missing a few components and polishing. 
+Current app: https://github.com/corneliusellen/outbreak
 
 ### Goals
 
@@ -31,7 +42,12 @@ Provide relevant background information to give context about why the solution w
 
 ### Solution Overview
 
-Document the technical approach to solving the problem. This can include code snippets, diagrams, and text, and more. This portion of the doc requires the most research, planning, and preparation. 
+* Web application for building forms dynamically
+* Built with React and Rails
+* Deployed to Dokku: https://outbreakers.xyz/
+  * If the deployment isn't up, see deployment instructions
+
+[Figma Prototype](https://www.figma.com/proto/qJRB9hSnlq69Gg5eIRCdqQ/CO_Public_Health?node-id=29-1483&scaling=scale-down&page-id=29%3A1465&starting-point-node-id=29%3A1483)
 
 ## Options Considered 
 
