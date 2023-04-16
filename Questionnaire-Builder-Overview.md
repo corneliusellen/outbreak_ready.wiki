@@ -1,5 +1,3 @@
-# Questionnaire Builder Overview
-
 ## Project
 
 This tool will be used by local and state health departments in the midwest states to assist foodborne investigators in building questionnaires specific to an outbreak.
