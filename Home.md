@@ -46,12 +46,20 @@ The currently outstanding feature requests include:
 
 ## Options Considered 
 
-Describe any alternatives that may have been considered in this design. (This section is optional.)
+Another potential solution would be to use [Google Forms](https://docs.google.com/forms/u/0/?tgif=d) with a [Form Builder](https://workspace.google.com/marketplace/app/form_builder_for_sheets/463417060578) addon. Google Docs can be used to automatically pull text from food menus through [OCR](https://support.google.com/drive/answer/176692?hl=en&co=GENIE.Platform%3DDesktop).
+
+* Google Sheets is a free service managed by Google and accessible with a standard Google account.
+* Form Builder is a Google Sheets [addon](https://developers.google.com/apps-script/overview).
+  * Addons can be free or paid, but can also be built with standard JavaScript and would likely be easier to maintain than a full website application.
 
 ### Pros
 
-Outline the pros of alternatives considered.
+* Portability/Compatibility - Google Forms exports data to Google Sheets, and Sheets is used widely because of its parity with Excel. This makes it is easy to export/import data to/from Sheets and interact with data using standard macros.
+* Usability - Google is well known for making accessible services tailored to many demographics and provides their own onboarding documentation.
+* Security - Google is well known for making secure applications and Google Forms is even HIPPA compliant.
+* Availability/Reliability/Performance/Scalability - Google is known for making highly available and scalable services with minimal downtime and high data consistency.
+* Cost - Google Forms is free up to 15GB. Results data can be downloaded and used with Excel or other local services if 15GB is exceeded. (The assumption is that government agencies have access to Excel.)
 
 ### Cons
 
-Outline the cons of alternatives considered.
+* Using a standard service like Google Forms removes 95% of the complications in building, deploying, and maintaining a custom web app. It does however run the risk of [vendor lock-in](https://www.cloudflare.com/learning/cloud/what-is-vendor-lock-in/) if Google were to ever change the terms of their services.
