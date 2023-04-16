@@ -65,3 +65,4 @@ Another potential solution would be to use [Google Forms](https://docs.google.co
 ### Cons
 
 * Using a standard service like Google Forms removes 95% of the complications in building, deploying, and maintaining a custom web app. It does however run the risk of [vendor lock-in](https://www.cloudflare.com/learning/cloud/what-is-vendor-lock-in/) if Google were to ever change the terms of their services.
+* If an off the shelf form builder addon is not available for free, a custom form builder addon would need to be added and maintained. Maintenance needs depends on how often Google changes their Forms application.
