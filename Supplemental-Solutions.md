@@ -22,6 +22,9 @@ Restaurant Menu Form
 
 # Templated Form Building
 
+Generate a Google Form from a Google Sheet. This would be more scalable and easily maintainable than a web app.
+https://support.google.com/docs/answer/6281888?hl=en&co=GENIE.Platform%3DDesktop#zippy=%2Ccreate-a-form-in-google-sheets
+
 Questionnaires are tag-based. There is a general set of questions and a specific set of questions that are built into a single questionnaire depending on where the outbreak originated. The list of questions for each origination are located in the supporting materials.
 
 A questionnaire is composed of: General Questions + Questions related to the origination of the outbreak (prison, childcare, restaurant, etc)
