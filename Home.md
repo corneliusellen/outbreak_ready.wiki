@@ -63,8 +63,9 @@ Another potential form solution would be to use [Google Forms](https://docs.goog
 * Security - Google is well known for making secure applications and Google Forms is even HIPPA compliant.
 * Availability/Reliability/Performance/Scalability - Google is known for making highly available and scalable services with minimal downtime and high data consistency.
 * Cost - Google Forms is free up to 15GB. Results data can be downloaded and used with Excel or other local services if 15GB is exceeded. (The assumption is that government agencies have access to Excel.)
+* Using a widely available and compatible service like Google Forms negates the need of having to build, deploy, maintain, and host a custom web app.
 
 ### Cons
 
-* Using a standard service like Google Forms removes 95% of the complications in building, deploying, and maintaining a custom web app. It does however run the risk of [vendor lock-in](https://www.cloudflare.com/learning/cloud/what-is-vendor-lock-in/) if Google were to ever change the terms of their services.
+* Vendor lock-in: If Google changes their terms of service in a way that is incompatible with free use, forms would need to be migrated to a different service.
 * If an off the shelf form builder addon is not available for free, a custom form builder addon would need to be added and maintained. Maintenance needs depends on how often Google changes their Forms application.
